@@ -128,7 +128,15 @@ main {
 }
 
 .card h3 { color: var(--navy); }
+.card {
+  border-top: 4px solid #c8a45d;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(16, 36, 61, 0.12);
+}
 .panel { margin: 28px 0; }
 
 .tag {
